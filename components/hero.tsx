@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
+import { useRef } from "react";
 import { ArrowDown, Play } from "lucide-react";
 import { AppPreview } from "@/components/app-preview";
 import { HeroBeamBackdrop, HeroBeamRim } from "@/components/hero-beam";
@@ -11,9 +12,11 @@ const ease = [0.22, 1, 0.36, 1] as const;
 
 export function Hero() {
   const reduce = useReducedMotion();
+  const previewRef = useRef<HTMLDivElement>(null);
 
   return (
     <section id="top" className="relative overflow-hidden pt-[72px]">
+      <HeroBeamBackdrop surfaceRef={previewRef} />
       {/* backdrop */}
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute inset-0 grid-bg mask-radial opacity-60" />
@@ -109,8 +112,7 @@ export function Hero() {
           </motion.div>
         </div>
 
-        <div className="relative mx-auto mt-14 w-full max-w-[1120px] sm:mt-20">
-          <HeroBeamBackdrop />
+        <div ref={previewRef} className="relative mx-auto mt-14 w-full max-w-[1120px] sm:mt-20">
           <div className="relative z-10">
             <AppPreview />
           </div>

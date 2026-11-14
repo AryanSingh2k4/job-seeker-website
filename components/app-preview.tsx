@@ -358,7 +358,7 @@ export function AppPreview() {
       <div className="pointer-events-none absolute -inset-x-8 -top-10 bottom-1/3 -z-10 rounded-[50%] bg-amber/10 blur-[90px]" />
 
       {/* window */}
-      <div className="overflow-hidden rounded-2xl border border-line-strong bg-[#111216] shadow-[0_60px_160px_-60px_rgba(0,0,0,1)]">
+      <div data-beam-surface className="overflow-hidden rounded-2xl border border-line-strong bg-[#111216] shadow-[0_60px_160px_-60px_rgba(0,0,0,1)]">
         {/* chrome */}
         <div className="flex h-11 items-center justify-between border-b border-line bg-[#15161a] px-3.5">
           <div className="flex items-center gap-1.5">
