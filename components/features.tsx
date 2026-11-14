@@ -46,7 +46,7 @@ function FeatureCard({ feature }: { feature: (typeof features)[number] }) {
     <Reveal className={cn("group", feature.className)}>
       <div
         onPointerMove={onMove}
-        className="spotlight relative flex h-full flex-col overflow-hidden rounded-[26px] border border-line bg-[#272d3a] p-6 transition-colors duration-500 hover:border-line-strong sm:p-8"
+        className="spotlight relative flex h-full flex-col overflow-hidden rounded-[26px] border border-line bg-[#2a3140] p-6 transition-colors duration-500 hover:border-line-strong sm:p-8"
       >
         <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/12 to-transparent" />
         <div className="eyebrow">{feature.eyebrow}</div>

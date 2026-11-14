@@ -13,13 +13,13 @@ export function HeroBeamBackdrop() {
   const reduce = useReducedMotion();
 
   return (
-    <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 select-none">
+    <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0 select-none max-sm:opacity-90">
       {/* haze hanging above the window, around the shaft */}
       <div className="absolute bottom-full left-[98%] h-[100vh] w-0">
         {[
-          { x: "-9rem", b: "4rem", w: "40rem", h: "24rem", o: 0.05, dur: 27 },
-          { x: "4rem", b: "20rem", w: "30rem", h: "20rem", o: 0.035, dur: 34 },
-          { x: "-14rem", b: "36rem", w: "46rem", h: "26rem", o: 0.03, dur: 41 },
+          { x: "-9rem", b: "4rem", w: "40rem", h: "24rem", o: 0.09, dur: 27 },
+          { x: "4rem", b: "20rem", w: "30rem", h: "20rem", o: 0.06, dur: 34 },
+          { x: "-14rem", b: "36rem", w: "46rem", h: "26rem", o: 0.05, dur: 41 },
         ].map((cloud) => (
           <motion.div
             key={cloud.dur}
@@ -49,36 +49,35 @@ export function HeroBeamBackdrop() {
           {/* the light itself, dispersed through the air */}
           {[
             {
-              w: "42rem",
+              w: "w-[42rem] max-sm:w-[20rem]",
               blur: "blur-[170px]",
-              bg: "linear-gradient(to top, rgba(150,240,190,0.17), rgba(116,196,147,0.095) 58%, rgba(116,196,147,0) 100%)",
+              bg: "linear-gradient(to top, rgba(150,240,190,0.22), rgba(116,196,147,0.12) 58%, rgba(116,196,147,0) 100%)",
             },
             {
-              w: "18rem",
+              w: "w-[18rem] max-sm:w-[11rem]",
               blur: "blur-[80px]",
-              bg: "linear-gradient(to top, rgba(196,250,218,0.25), rgba(150,235,186,0.13) 58%, rgba(150,235,186,0) 100%)",
+              bg: "linear-gradient(to top, rgba(196,250,218,0.34), rgba(150,235,186,0.18) 58%, rgba(150,235,186,0) 100%)",
             },
             {
-              w: "6.5rem",
+              w: "w-[6.5rem] max-sm:w-[5rem]",
               blur: "blur-[34px]",
-              bg: "linear-gradient(to top, rgba(226,255,238,0.4), rgba(190,250,214,0.21) 60%, rgba(190,250,214,0.03) 92%, rgba(190,250,214,0) 100%)",
+              bg: "linear-gradient(to top, rgba(226,255,238,0.56), rgba(190,250,214,0.3) 60%, rgba(190,250,214,0.04) 92%, rgba(190,250,214,0) 100%)",
             },
             {
-              w: "2.2rem",
+              w: "w-[2.2rem] max-sm:w-[1.9rem]",
               blur: "blur-[16px]",
-              bg: "linear-gradient(to top, rgba(241,255,247,0.62), rgba(214,252,229,0.4) 62%, rgba(214,252,229,0.06) 94%, rgba(214,252,229,0) 100%)",
+              bg: "linear-gradient(to top, rgba(247,255,251,0.82), rgba(220,253,234,0.52) 62%, rgba(220,253,234,0.08) 94%, rgba(214,252,229,0) 100%)",
             },
             {
-              w: "0.35rem",
+              w: "w-[0.35rem]",
               blur: "blur-[7px]",
-              bg: "linear-gradient(to top, rgba(255,255,255,0.8), rgba(233,255,242,0.46) 66%, rgba(233,255,242,0.08) 95%, rgba(233,255,242,0) 100%)",
+              bg: "linear-gradient(to top, rgba(255,255,255,0.96), rgba(238,255,246,0.6) 66%, rgba(238,255,246,0.1) 95%, rgba(233,255,242,0) 100%)",
             },
           ].map((layer) => (
             <div
               key={layer.w}
-              className={`absolute inset-y-0 left-1/2 -translate-x-1/2 ${layer.blur}`}
+              className={`absolute inset-y-0 left-1/2 -translate-x-1/2 ${layer.w} ${layer.blur}`}
               style={{
-                width: layer.w,
                 background: layer.bg,
                 maskImage: "linear-gradient(to right, transparent 0%, #000 32%, #000 68%, transparent 100%)",
                 WebkitMaskImage: "linear-gradient(to right, transparent 0%, #000 32%, #000 68%, transparent 100%)",
@@ -131,30 +130,30 @@ export function HeroBeamBackdrop() {
       {/* the bloom where the light meets the edge */}
       <div className="absolute left-[98%] top-0 h-0 w-0">
         <motion.div
-          className="absolute -ml-[40rem] -mt-[15rem] h-[30rem] w-[80rem] rounded-[50%] blur-[100px]"
+          className="absolute -ml-[40rem] -mt-[15rem] h-[34rem] w-[92rem] rounded-[50%] blur-[110px] max-sm:-ml-[23rem] max-sm:-mt-[9rem] max-sm:h-[20rem] max-sm:w-[46rem]"
           style={{
             background:
-              "radial-gradient(ellipse at center, rgba(196,250,218,0.34) 0%, rgba(116,196,147,0.16) 34%, rgba(84,168,120,0.05) 62%, rgba(84,168,120,0) 82%)",
+              "radial-gradient(ellipse at center, rgba(206,253,226,0.46) 0%, rgba(130,214,164,0.22) 34%, rgba(84,168,120,0.07) 62%, rgba(84,168,120,0) 82%)",
           }}
           initial={reduce ? false : { opacity: 0, scaleX: 0.32, scaleY: 0.4 }}
           animate={{ opacity: 1, scaleX: 1, scaleY: 1 }}
           transition={{ duration: 1.5, delay: 1.42, ease }}
         />
         <motion.div
-          className="absolute -ml-[24rem] -mt-[8rem] h-[16rem] w-[48rem] rounded-[50%] blur-[60px]"
+          className="absolute -ml-[24rem] -mt-[8rem] h-[18rem] w-[56rem] rounded-[50%] blur-[66px] max-sm:-ml-[14rem] max-sm:-mt-[5rem] max-sm:h-[12rem] max-sm:w-[30rem]"
           style={{
             background:
-              "radial-gradient(ellipse at center, rgba(226,255,238,0.42) 0%, rgba(170,242,200,0.24) 32%, rgba(116,196,147,0) 72%)",
+              "radial-gradient(ellipse at center, rgba(238,255,246,0.6) 0%, rgba(184,246,210,0.32) 32%, rgba(116,196,147,0) 72%)",
           }}
           initial={reduce ? false : { opacity: 0, scaleX: 0.2, scaleY: 0.5 }}
           animate={{ opacity: 1, scaleX: 1, scaleY: 1 }}
           transition={{ duration: 1.3, delay: 1.48, ease }}
         />
         <motion.div
-          className="absolute -ml-[8rem] -mt-[3rem] h-[6rem] w-[16rem] rounded-[50%] blur-[26px]"
+          className="absolute -ml-[8rem] -mt-[3rem] h-[7rem] w-[19rem] rounded-[50%] blur-[28px] max-sm:-ml-[6rem] max-sm:-mt-[2.5rem] max-sm:h-[6rem] max-sm:w-[14rem]"
           style={{
             background:
-              "radial-gradient(ellipse at center, rgba(245,255,250,0.8) 0%, rgba(210,252,228,0.4) 34%, rgba(180,248,206,0) 72%)",
+              "radial-gradient(ellipse at center, rgba(252,255,253,0.92) 0%, rgba(224,255,238,0.5) 34%, rgba(180,248,206,0) 72%)",
           }}
           initial={reduce ? false : { opacity: 0, scale: 0.3 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -164,10 +163,10 @@ export function HeroBeamBackdrop() {
 
       {/* rays fanning out from the point of impact, mostly falling left along the edge */}
       <motion.div
-        className="absolute left-[98%] top-0 h-[19rem] w-[46rem] -translate-x-1/2 -translate-y-full blur-[2px]"
+        className="absolute left-[98%] top-0 h-[19rem] w-[46rem] -translate-x-1/2 -translate-y-full blur-[2px] max-sm:h-[14rem] max-sm:w-[26rem]"
         style={{
           background:
-            "repeating-conic-gradient(from 250deg at 50% 100%, rgba(255,255,255,0) 0deg 1.15deg, rgba(206,253,226,0.11) 1.5deg 2.2deg)",
+            "repeating-conic-gradient(from 250deg at 50% 100%, rgba(255,255,255,0) 0deg 1.15deg, rgba(206,253,226,0.14) 1.5deg 2.2deg)",
           maskImage: "radial-gradient(ellipse 62% 100% at 50% 100%, #000 0%, transparent 74%)",
           WebkitMaskImage: "radial-gradient(ellipse 62% 100% at 50% 100%, #000 0%, transparent 74%)",
         }}

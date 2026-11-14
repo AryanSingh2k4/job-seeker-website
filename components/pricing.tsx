@@ -36,7 +36,7 @@ export function Pricing() {
         </div>
 
         <Reveal delay={0.18}>
-          <div className="relative mx-auto mt-12 max-w-[980px] overflow-hidden rounded-[28px] border border-line bg-[#272d3a] shadow-[0_60px_120px_-70px_rgba(0,0,0,1)]">
+          <div className="relative mx-auto mt-12 max-w-[980px] overflow-hidden rounded-[28px] border border-line bg-[#2a3140] shadow-[0_60px_120px_-70px_rgba(0,0,0,1)]">
             <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-amber/50 to-transparent" />
             <div className="pointer-events-none absolute -left-24 top-1/2 h-64 w-64 -translate-y-1/2 rounded-full bg-amber/10 blur-[80px]" />
 

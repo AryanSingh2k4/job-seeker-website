@@ -89,7 +89,7 @@ export function Privacy() {
           <Reveal delay={0.15}>
             <div className="relative">
               <div className="pointer-events-none absolute -inset-6 -z-10 rounded-[36px] bg-amber/[0.06] blur-2xl" />
-              <div className="relative overflow-hidden rounded-[28px] border border-line bg-[#272d3a] p-6 sm:p-8">
+              <div className="relative overflow-hidden rounded-[28px] border border-line bg-[#2a3140] p-6 sm:p-8">
                 <div className="pointer-events-none absolute inset-0 grid-bg-fine opacity-30" />
                 <div className="relative">
                   <div className="flex items-center justify-between">

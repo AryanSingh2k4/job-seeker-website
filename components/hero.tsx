@@ -21,7 +21,7 @@ export function Hero() {
         <div className="absolute inset-0 bg-[radial-gradient(52%_46%_at_4%_20%,rgba(132,152,184,0.2),transparent_70%)]" />
         <div className="absolute inset-0 bg-[radial-gradient(60%_44%_at_40%_0%,rgba(150,160,180,0.09),transparent_72%)]" />
         <div className="absolute inset-0 bg-[radial-gradient(44%_38%_at_24%_72%,rgba(203,183,154,0.07),transparent_70%)]" />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(34,36,45,0.6)_0%,rgba(22,24,31,0)_36%,rgba(22,24,31,0)_70%,#16181f_100%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(34,36,45,0.6)_0%,rgba(21,23,29,0)_36%,rgba(21,23,29,0)_70%,#15171d_100%)]" />
         <div className="absolute left-1/2 top-[26rem] h-[30rem] w-[54rem] -translate-x-1/2 rounded-full bg-amber/[0.055] blur-[130px]" />
       </div>
 
