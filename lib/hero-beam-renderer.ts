@@ -202,7 +202,8 @@ export function createHeroBeam(canvas: HTMLCanvasElement, surface: HTMLElement, 
     const s = Math.max(.6, Math.min(width / 1280, 1.25));
     const { left, top, right, bottom, radius } = bounds;
     const compact = width < 768;
-    const anchor = left + (right - left) * (compact ? .94 : .87);
+    // Keep the shaft near the preview's right edge so it clears the hero copy.
+    const anchor = left + (right - left) * .94;
     const fallProgress = Math.max(0, Math.min((elapsed - .2) / 1.15, 1));
     const front = -100 + (top + 180) * Math.pow(fallProgress, 1.35);
     const impactAt = .2 + 1.15 * Math.pow((top + 100) / (top + 180), 1 / 1.35);

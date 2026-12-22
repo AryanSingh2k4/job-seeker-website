@@ -16,7 +16,7 @@
   left: 50%;
   width: min(1120px, calc(100% - 40px));
   transform: translateX(-50%);
-  background: linear-gradient(90deg, transparent 70%, #74c4931f 82%, #c6ffdb85 86.5%, #f2fff8 87%, #b3f5cd85 87.5%, #74c4931f 92%, transparent);
+  background: linear-gradient(90deg, transparent 78%, #74c4931f 88%, #c6ffdb85 92.5%, #f2fff8 94%, #b3f5cd85 94.5%, #74c4931f 97%, transparent);
   mask-image: linear-gradient(#000 0%, #000 32%, transparent 56%);
 }
 
@@ -28,7 +28,7 @@
   z-index: 20;
   border: 1px solid transparent;
   border-radius: 16px;
-  background: linear-gradient(90deg, transparent 28%, #74c49330 54%, #dcffeaa6 81%, #f5fff8e8 88%, #a6ebbd66) border-box;
+  background: linear-gradient(90deg, transparent 34%, #74c49330 62%, #dcffeaa6 87%, #f5fff8e8 93.5%, #a6ebbd66) border-box;
   mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   mask-composite: exclude;
   pointer-events: none;
