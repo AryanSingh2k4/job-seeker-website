@@ -1,21 +1,23 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Serif, JetBrains_Mono, Manrope } from "next/font/google";
+import localFont from "next/font/local";
+import { DM_Sans, JetBrains_Mono } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { site } from "@/lib/content";
 import "./globals.css";
 
-const instrument = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
-  variable: "--font-instrument",
+const display = localFont({
+  src: [
+    { path: "./fonts/anthropic-serif-roman.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/anthropic-serif-italic.woff2", weight: "400", style: "italic" },
+  ],
+  variable: "--font-anthropic",
   display: "swap",
 });
 
-const manrope = Manrope({
+const sans = DM_Sans({
   subsets: ["latin"],
-  variable: "--font-manrope",
+  variable: "--font-dm-sans",
   display: "swap",
 });
 
@@ -75,7 +77,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${instrument.variable} ${manrope.variable} ${jetbrains.variable}`}>
+    <html lang="en" className={`${display.variable} ${sans.variable} ${jetbrains.variable}`}>
       <body className="min-h-screen bg-bg text-ink antialiased">
         <a
           href="#main"

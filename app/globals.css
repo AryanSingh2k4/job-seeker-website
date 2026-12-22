@@ -23,8 +23,8 @@
   --color-paper-muted: #5c574d;
   --color-paper-line: rgba(25, 24, 20, 0.12);
 
-  --font-sans: var(--font-manrope), "Manrope", ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-instrument), "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-dm-sans), "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-anthropic), "Anthropic Serif", "Iowan Old Style", Georgia, serif;
   --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
 
   --animate-marquee: marquee 46s linear infinite;
@@ -90,16 +90,16 @@ body {
 .display {
   font-family: var(--font-display);
   font-weight: 400;
-  letter-spacing: -0.035em;
-  line-height: 0.94;
+  letter-spacing: -0.022em;
+  line-height: 1;
   text-wrap: balance;
 }
 
 .display-tight {
   font-family: var(--font-display);
   font-weight: 400;
-  letter-spacing: -0.045em;
-  line-height: 0.9;
+  letter-spacing: -0.032em;
+  line-height: 0.96;
 }
 
 .eyebrow {
