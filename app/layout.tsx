@@ -30,8 +30,8 @@ const jetbrains = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "JobSeeker — Apply with proof.",
-    template: "%s — JobSeeker",
+    default: "JobSeeker | Apply with proof.",
+    template: "%s | JobSeeker",
   },
   description: site.description,
   applicationName: site.name,
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     "privacy",
   ],
   openGraph: {
-    title: "JobSeeker — Apply with proof.",
+    title: "JobSeeker | Apply with proof.",
     description: site.description,
     siteName: site.name,
     type: "website",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "JobSeeker — Apply with proof.",
+    title: "JobSeeker | Apply with proof.",
     description: site.description,
   },
   robots: {
