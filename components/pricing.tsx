@@ -24,7 +24,7 @@ export function Pricing() {
             <h2 className="display mt-5 text-[clamp(2.8rem,5.4vw,4.8rem)]">
               Free while it's
               <br />
-              <span className="italic text-amber">in beta.</span>
+              <span className="italic text-warm">in beta.</span>
             </h2>
           </Reveal>
           <Reveal delay={0.16}>
@@ -36,15 +36,15 @@ export function Pricing() {
         </div>
 
         <Reveal delay={0.18}>
-          <div className="relative mx-auto mt-12 max-w-[980px] overflow-hidden rounded-[28px] border border-line bg-[#2a3140] shadow-[0_60px_120px_-70px_rgba(0,0,0,1)]">
-            <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-amber/50 to-transparent" />
-            <div className="pointer-events-none absolute -left-24 top-1/2 h-64 w-64 -translate-y-1/2 rounded-full bg-amber/10 blur-[80px]" />
+          <div className="relative mx-auto mt-12 max-w-[980px] overflow-hidden rounded-[28px] border border-line bg-[#1e2127] shadow-[0_60px_120px_-70px_rgba(0,0,0,1)]">
+            <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-warning/50 to-transparent" />
+            <div className="pointer-events-none absolute -left-24 top-1/2 h-64 w-64 -translate-y-1/2 rounded-full bg-warning/10 blur-[80px]" />
 
             <div className="relative grid lg:grid-cols-[0.9fr_1.1fr]">
               <div className="border-b border-line p-8 sm:p-10 lg:border-b-0 lg:border-r">
                 <div className="flex items-center gap-2">
-                  <span className="flex items-center gap-1.5 rounded-full border border-amber/25 bg-amber/10 px-2.5 py-1 text-[9px] font-medium uppercase tracking-[0.1em] text-amber-strong">
-                    <span className="h-1 w-1 rounded-full bg-amber" />
+                  <span className="flex items-center gap-1.5 rounded-full border border-warning/30 bg-warning/10 px-2.5 py-1 text-[9px] font-medium uppercase tracking-[0.1em] text-warning">
+                    <span className="h-1 w-1 rounded-full bg-warning" />
                     Beta
                   </span>
                   <span className="mono text-[9px] text-faint">v{site.version}</span>
@@ -61,7 +61,7 @@ export function Pricing() {
                 <Magnetic strength={0.18}>
                   <a
                     href="#download"
-                    className="group mt-7 inline-flex h-11 items-center gap-2 rounded-full bg-ink px-5 text-[13px] font-semibold text-bg transition-colors hover:bg-amber-strong"
+                    className="group mt-7 inline-flex h-11 items-center gap-2 rounded-full bg-ink px-5 text-[13px] font-semibold text-bg transition-colors hover:bg-white/90"
                   >
                     Download the beta
                     <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -76,8 +76,8 @@ export function Pricing() {
                 <ul className="mt-4 space-y-3">
                   {included.map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
-                      <span className="mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-full border border-jade/25 bg-jade/10">
-                        <Check className="h-2.5 w-2.5 text-jade" />
+                      <span className="mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-full border border-success/25 bg-success/10">
+                        <Check className="h-2.5 w-2.5 text-success" />
                       </span>
                       <span className="text-[12.5px] leading-relaxed text-muted">{item}</span>
                     </li>
@@ -87,7 +87,7 @@ export function Pricing() {
                 <div className="mt-7 grid gap-2.5 sm:grid-cols-2">
                   <div className="rounded-xl border border-line bg-white/[0.025] p-3">
                     <div className="flex items-center gap-1.5 text-[10px] font-medium text-ink">
-                      <KeyRound className="h-3 w-3 text-amber" />
+                      <KeyRound className="h-3 w-3 text-warning" />
                       Bring your own key
                     </div>
                     <div className="mt-1 text-[9.5px] leading-relaxed text-faint">
@@ -96,7 +96,7 @@ export function Pricing() {
                   </div>
                   <div className="rounded-xl border border-line bg-white/[0.025] p-3">
                     <div className="flex items-center gap-1.5 text-[10px] font-medium text-ink">
-                      <MonitorCheck className="h-3 w-3 text-jade" />
+                      <MonitorCheck className="h-3 w-3 text-success" />
                       Runs on Windows 10+
                     </div>
                     <div className="mt-1 text-[9.5px] leading-relaxed text-faint">

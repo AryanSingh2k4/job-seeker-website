@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { DM_Sans, JetBrains_Mono } from "next/font/google";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { site } from "@/lib/content";
@@ -8,22 +7,23 @@ import "./globals.css";
 
 const display = localFont({
   src: [
-    { path: "./fonts/anthropic-serif-roman.woff2", weight: "400", style: "normal" },
-    { path: "./fonts/anthropic-serif-italic.woff2", weight: "400", style: "italic" },
+    { path: "./fonts/petrona.woff2", weight: "100 900", style: "normal" },
   ],
-  variable: "--font-anthropic",
+  variable: "--font-petrona",
   display: "swap",
 });
 
-const sans = DM_Sans({
-  subsets: ["latin"],
-  variable: "--font-dm-sans",
+const sans = localFont({
+  src: [
+    { path: "./fonts/figtree.woff2", weight: "300 900", style: "normal" },
+    { path: "./fonts/figtree-italic.woff2", weight: "300 900", style: "italic" },
+  ],
+  variable: "--font-figtree",
   display: "swap",
 });
 
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
+const mono = localFont({
+  src: [{ path: "./fonts/jetbrains-mono.woff2", weight: "400 700", style: "normal" }],
   variable: "--font-jetbrains",
   display: "swap",
 });
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#16181f",
+  themeColor: "#15171b",
   colorScheme: "dark",
   width: "device-width",
   initialScale: 1,
@@ -77,7 +77,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${display.variable} ${sans.variable} ${jetbrains.variable}`}>
+    <html lang="en" className={`${display.variable} ${sans.variable} ${mono.variable}`}>
       <body className="min-h-screen bg-bg text-ink antialiased">
         <a
           href="#main"

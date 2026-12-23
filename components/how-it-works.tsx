@@ -46,7 +46,7 @@ export function HowItWorks() {
         <div className="max-w-[760px]">
           <Reveal>
             <div className="eyebrow flex items-center gap-2.5">
-              <span className="h-px w-8 bg-amber/60" />
+              <span className="h-px w-8 bg-clay/70" />
               How it works
             </div>
           </Reveal>
@@ -54,7 +54,7 @@ export function HowItWorks() {
             <h2 className="display mt-5 text-[clamp(2.6rem,5.2vw,4.6rem)]">
               A quieter way to run
               <br />
-              the <span className="italic text-amber">whole hunt.</span>
+              the <span className="italic text-warm">whole hunt.</span>
             </h2>
           </Reveal>
           <Reveal delay={0.16}>
@@ -79,13 +79,13 @@ export function HowItWorks() {
                     className="group relative flex items-baseline gap-3 py-2.5 pl-5"
                   >
                     <span
-                      className={`absolute -left-px top-2.5 bottom-2.5 w-px origin-top bg-amber transition-transform duration-500 ${
+                      className={`absolute -left-px top-2.5 bottom-2.5 w-px origin-top bg-accent transition-transform duration-500 ${
                         active === index ? "scale-y-100" : "scale-y-0"
                       }`}
                     />
                     <span
                       className={`mono text-[10px] transition-colors ${
-                        active === index ? "text-amber" : "text-faint"
+                        active === index ? "text-accent" : "text-faint"
                       }`}
                     >
                       {step.number}
@@ -121,12 +121,12 @@ export function HowItWorks() {
                 className="scroll-mt-28 lg:sticky"
                 style={{ top: `${104 + index * 18}px`, zIndex: index + 1 }}
               >
-                <div className="mb-5 overflow-hidden rounded-[26px] border border-line bg-gradient-to-br from-[#1a1b20] via-[#15161a] to-[#111216] shadow-[0_40px_100px_-50px_rgba(0,0,0,0.95)] sm:mb-6 lg:mb-8">
+                <div className="mb-5 overflow-hidden rounded-[26px] border border-line bg-gradient-to-br from-[#262930] via-[#1a1d23] to-[#15171b] shadow-[0_40px_100px_-50px_rgba(0,0,0,0.95)] sm:mb-6 lg:mb-8">
                   <div className="grid lg:grid-cols-[1.02fr_0.98fr]">
                     <div className="relative p-7 sm:p-10 lg:p-12">
                       <div className="flex items-center gap-3">
-                        <span className="mono text-[11px] text-amber">{step.number}</span>
-                        <span className="h-px w-8 bg-amber/40" />
+                        <span className="mono text-[11px] text-accent">{step.number}</span>
+                        <span className="h-px w-8 bg-accent/40" />
                         <span className="eyebrow">{step.kicker}</span>
                       </div>
                       <h3 className="display mt-5 max-w-[14ch] text-[clamp(2rem,3.6vw,3.35rem)]">
@@ -154,7 +154,7 @@ export function HowItWorks() {
                       </div>
                     </div>
 
-                    <div className="relative min-h-[330px] overflow-hidden border-t border-line bg-[#101114] lg:min-h-full lg:border-l lg:border-t-0">
+                    <div className="relative min-h-[330px] overflow-hidden border-t border-line bg-[#181a20] lg:min-h-full lg:border-l lg:border-t-0">
                       <div className="pointer-events-none absolute inset-0 grid-bg-fine opacity-40" />
                       <div
                         className="pointer-events-none absolute -right-20 top-0 h-64 w-64 rounded-full blur-[70px]"

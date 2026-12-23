@@ -5,7 +5,7 @@ export const site = {
     "A private desktop app that finds roles, scores them against your verified resume, tailors the application, and fills the form in a visible browser. It stops before Submit.",
   repo: "https://github.com/AryanSingh2k4/Job-Seeker",
   releases: "https://github.com/AryanSingh2k4/Job-Seeker/releases/latest",
-  version: "0.1.0",
+  version: "0.3.1",
 };
 
 export const nav = [
@@ -31,7 +31,7 @@ export const steps = [
     title: "Wake up to a finished first pass.",
     body: "JobSeeker sweeps the boards you already trust on the schedule you set. Every role is deduped, sanitised, and filed into one quiet inbox — not a firehose.",
     detail: "50 companies a day, max. Quality over volume, by design.",
-    accent: "#e3a55f",
+    accent: "#e0b45c",
   },
   {
     number: "02",
@@ -55,7 +55,7 @@ export const steps = [
     title: "The browser fills. You decide.",
     body: "JobSeeker opens a real, visible browser and fills the application. Then it stops at the review screen and waits. No silent submissions. No spray and pray.",
     detail: "Submit is yours. That's not a setting — it's the product.",
-    accent: "#e3a55f",
+    accent: "#ffffff",
   },
 ];
 

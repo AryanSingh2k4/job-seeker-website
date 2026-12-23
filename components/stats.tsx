@@ -20,7 +20,7 @@ export function Stats() {
                 <span className="display text-[clamp(2.6rem,4.6vw,4.2rem)] leading-none text-ink">
                   <Counter value={stat.value} />
                 </span>
-                <span className="font-display text-[clamp(1.4rem,2.4vw,2rem)] text-amber">
+                <span className="font-display text-[clamp(1.4rem,2.4vw,2rem)] text-warm">
                   {stat.suffix}
                 </span>
               </div>

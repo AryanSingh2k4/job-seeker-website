@@ -20,12 +20,12 @@ export function Hero() {
       {/* backdrop */}
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute inset-0 grid-bg mask-radial opacity-60" />
-        <div className="absolute inset-0 bg-[radial-gradient(70%_55%_at_84%_4%,rgba(227,165,95,0.18),transparent_62%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(52%_46%_at_4%_20%,rgba(132,152,184,0.2),transparent_70%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(60%_44%_at_40%_0%,rgba(150,160,180,0.09),transparent_72%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(44%_38%_at_24%_72%,rgba(203,183,154,0.07),transparent_70%)]" />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(34,36,45,0.6)_0%,rgba(21,23,29,0)_36%,rgba(21,23,29,0)_70%,#15171d_100%)]" />
-        <div className="absolute left-1/2 top-[26rem] h-[30rem] w-[54rem] -translate-x-1/2 rounded-full bg-amber/[0.055] blur-[130px]" />
+        <div className="absolute inset-0 bg-[radial-gradient(70%_55%_at_84%_4%,rgba(116,196,147,0.14),transparent_62%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(52%_46%_at_4%_20%,rgba(203,183,154,0.13),transparent_70%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(60%_44%_at_40%_0%,rgba(224,180,92,0.09),transparent_72%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(44%_38%_at_24%_72%,rgba(224,134,111,0.07),transparent_70%)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(30,33,39,0.55)_0%,rgba(21,23,27,0)_36%,rgba(21,23,27,0)_70%,#15171b_100%)]" />
+        <div className="absolute left-1/2 top-[26rem] h-[30rem] w-[54rem] -translate-x-1/2 rounded-full bg-clay/[0.07] blur-[130px]" />
       </div>
 
       <div className="mx-auto max-w-[1320px] px-5 pb-20 pt-16 sm:px-8 sm:pb-28 sm:pt-24 lg:pt-28">
@@ -45,10 +45,10 @@ export function Hero() {
               animate={{ scale: 1, opacity: 1, rotate: -3.5 }}
               transition={{ duration: 0.9, delay: 0.26, ease }}
             >
-              <LogoMark className="h-[0.56em] w-[0.56em] drop-shadow-[0_0_46px_rgba(227,165,95,0.4)]" />
+              <LogoMark className="h-[0.56em] w-[0.56em] drop-shadow-[0_0_46px_rgba(203,183,154,0.4)]" />
             </motion.span>
             <motion.span
-              className="inline-block pr-[0.07em] italic text-amber"
+              className="inline-block pr-[0.07em] italic text-warm"
               initial={reduce ? false : { y: "0.46em", opacity: 0, filter: "blur(10px)" }}
               animate={{ y: "0em", opacity: 1, filter: "blur(0px)" }}
               transition={{ duration: 1.15, delay: 0.3, ease }}
@@ -77,7 +77,7 @@ export function Hero() {
             <Magnetic strength={0.2}>
               <a
                 href="#download"
-                className="group relative inline-flex h-12 items-center gap-2.5 overflow-hidden rounded-full bg-ink pl-6 pr-5 text-[14px] font-semibold text-bg transition-colors hover:bg-amber-strong"
+                className="group relative inline-flex h-12 items-center gap-2.5 overflow-hidden rounded-full bg-ink pl-6 pr-5 text-[14px] font-semibold text-bg transition-colors hover:bg-white/90"
               >
                 <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/40 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
                 Download for Windows
@@ -88,8 +88,8 @@ export function Hero() {
               href="#how"
               className="group inline-flex h-12 items-center gap-2.5 rounded-full border border-line px-5 text-[14px] font-medium text-muted transition-colors hover:border-line-strong hover:text-ink"
             >
-              <span className="grid h-6 w-6 place-items-center rounded-full border border-line bg-white/[0.035] transition-colors group-hover:border-amber/40 group-hover:bg-amber/10">
-                <Play className="h-2.5 w-2.5 translate-x-px text-amber" />
+              <span className="grid h-6 w-6 place-items-center rounded-full border border-line bg-white/[0.035] transition-colors group-hover:border-warning/50 group-hover:bg-warning/10">
+                <Play className="h-2.5 w-2.5 translate-x-px text-warning" />
               </span>
               See how a run works
             </a>
@@ -102,7 +102,7 @@ export function Hero() {
             className="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-[11px] text-faint"
           >
             <span className="flex items-center gap-1.5">
-              <span className="h-1 w-1 rounded-full bg-jade" />
+              <span className="h-1 w-1 rounded-full bg-success" />
               Free while in beta
             </span>
             <span className="hidden h-3 w-px bg-line sm:block" />

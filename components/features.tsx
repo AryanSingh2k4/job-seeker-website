@@ -22,6 +22,15 @@ const visuals: Record<string, () => React.ReactElement> = {
   interrupt: InterruptVisual,
 };
 
+const tones: Record<string, string> = {
+  inbox: "#74c493",
+  score: "#e0b45c",
+  truth: "#cbb79a",
+  submit: "#e0866f",
+  local: "#74c493",
+  interrupt: "#e0b45c",
+};
+
 const extras = [
   "Dedupe by fingerprint",
   "Pre-filter noise",
@@ -35,6 +44,7 @@ const extras = [
 
 function FeatureCard({ feature }: { feature: (typeof features)[number] }) {
   const Visual = visuals[feature.id];
+  const tone = tones[feature.id] ?? "#cbb79a";
 
   const onMove = (event: PointerEvent<HTMLDivElement>) => {
     const rect = event.currentTarget.getBoundingClientRect();
@@ -46,17 +56,27 @@ function FeatureCard({ feature }: { feature: (typeof features)[number] }) {
     <Reveal className={cn("group", feature.className)}>
       <div
         onPointerMove={onMove}
-        className="spotlight relative flex h-full flex-col overflow-hidden rounded-[26px] border border-line bg-[#2a3140] p-6 transition-colors duration-500 hover:border-line-strong sm:p-8"
+        className="spotlight relative flex h-full flex-col overflow-hidden rounded-[26px] border border-line bg-[#1e2127] p-6 transition-colors duration-500 hover:border-line-strong sm:p-8"
       >
-        <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/12 to-transparent" />
-        <div className="eyebrow">{feature.eyebrow}</div>
+        <div
+          className="pointer-events-none absolute -right-16 -top-20 h-48 w-48 rounded-full opacity-20 blur-[70px]"
+          style={{ backgroundColor: tone }}
+        />
+        <div
+          className="pointer-events-none absolute inset-x-0 top-0 h-px"
+          style={{ background: `linear-gradient(90deg, transparent, ${tone}80, transparent)` }}
+        />
+        <div className="eyebrow relative flex items-center gap-2">
+          <span className="h-1.5 w-1.5 rounded-full" style={{ backgroundColor: tone }} />
+          {feature.eyebrow}
+        </div>
         <h3 className="mt-3 font-display text-[clamp(1.6rem,2.2vw,2.05rem)] leading-[1.05] tracking-[-0.03em]">
           {feature.title}
         </h3>
-        <p className="mt-3 max-w-[46ch] text-[13.5px] leading-[1.65] text-muted">
+        <p className="relative mt-3 max-w-[46ch] text-[13.5px] leading-[1.65] text-muted">
           {feature.body}
         </p>
-        <div className="mt-auto">
+        <div className="relative mt-auto">
           <Visual />
         </div>
       </div>
@@ -73,7 +93,7 @@ export function Features() {
           <div className="max-w-[720px]">
             <Reveal>
               <div className="eyebrow flex items-center gap-2.5">
-                <span className="h-px w-8 bg-amber/60" />
+                <span className="h-px w-8 bg-clay/70" />
                 The product
               </div>
             </Reveal>
@@ -81,7 +101,7 @@ export function Features() {
               <h2 className="display mt-5 text-[clamp(2.6rem,5.2vw,4.6rem)]">
                 Built like a tool,
                 <br />
-                not a <span className="italic text-amber">toy.</span>
+                not a <span className="italic text-warm">toy.</span>
               </h2>
             </Reveal>
           </div>

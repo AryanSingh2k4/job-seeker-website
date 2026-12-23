@@ -131,7 +131,12 @@ function compile(gl: WebGLRenderingContext, type: number, source: string) {
   return null;
 }
 
-export function createHeroBeam(canvas: HTMLCanvasElement, surface: HTMLElement, reducedMotion: boolean): (() => void) | undefined {
+export function createHeroBeam(
+  canvas: HTMLCanvasElement,
+  surface: HTMLElement,
+  reducedMotion: boolean,
+  tint?: string
+): (() => void) | undefined {
   const gl = canvas.getContext("webgl", {
     alpha: true, premultipliedAlpha: true, antialias: false, depth: false, stencil: false,
   });
@@ -163,8 +168,11 @@ export function createHeroBeam(canvas: HTMLCanvasElement, surface: HTMLElement, 
     ["resolution", "surface", "intro", "tint", "beamX", "radius", "scale", "time", "compact"]
       .map((name) => [name, gl.getUniformLocation(program, name)]),
   );
-  const jade = getComputedStyle(canvas).getPropertyValue("--color-jade").trim() || "#74c493";
-  const colour = /^#[\da-f]{6}$/i.test(jade) ? jade : "#74c493";
+  const fallback =
+    getComputedStyle(canvas).getPropertyValue("--beam-tint").trim() ||
+    getComputedStyle(canvas).getPropertyValue("--color-accent").trim() ||
+    "#f1f1f3";
+  const colour = /^#[\da-f]{6}$/i.test(tint ?? "") ? (tint as string) : /^#[\da-f]{6}$/i.test(fallback) ? fallback : "#f1f1f3";
   const rgb = [1, 3, 5].map((i) => parseInt(colour.slice(i, i + 2), 16) / 255);
   gl.uniform3f(uniform.tint, rgb[0], rgb[1], rgb[2]);
 

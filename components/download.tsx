@@ -53,28 +53,29 @@ export function Download() {
   }, []);
 
   return (
-    <section id="download" className="relative overflow-hidden bg-paper text-paper-ink">
-      <div className="pointer-events-none absolute inset-0 opacity-50 [background-image:linear-gradient(rgba(25,24,20,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(25,24,20,0.05)_1px,transparent_1px)] [background-size:44px_44px]" />
-      <div className="pointer-events-none absolute -right-32 -top-24 h-96 w-96 rounded-full bg-[#e3a55f]/30 blur-[110px]" />
+    <section id="download" className="relative overflow-hidden bg-bg-soft text-ink">
+      <div className="pointer-events-none absolute inset-0 opacity-50 [background-image:linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] [background-size:44px_44px]" />
+      <div className="pointer-events-none absolute -right-32 -top-24 h-96 w-96 rounded-full bg-[#74c493]/15 blur-[110px]" />
+      <div className="pointer-events-none absolute -bottom-24 -left-20 h-80 w-80 rounded-full bg-[#cbb79a]/12 blur-[110px]" />
 
       <div className="relative mx-auto max-w-[1320px] px-5 py-24 sm:px-8 sm:py-32">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <div className="max-w-[740px]">
             <Reveal>
-              <div className="eyebrow flex items-center gap-2.5 text-paper-muted!">
-                <span className="h-px w-8 bg-[#a95f18]" />
+              <div className="eyebrow flex items-center gap-2.5 text-muted!">
+                <span className="h-px w-8 bg-clay/70" />
                 Download
               </div>
             </Reveal>
             <Reveal delay={0.08}>
               <h2 className="display mt-5 text-[clamp(2.8rem,5.6vw,5rem)]">
                 Take it for
-                <br />a <span className="italic text-[#a95f18]">spin.</span>
+                <br />a <span className="italic text-warm">spin.</span>
               </h2>
             </Reveal>
           </div>
           <Reveal delay={0.16} className="max-w-[360px]">
-            <p className="text-[14.5px] leading-[1.7] text-paper-muted">
+            <p className="text-[14.5px] leading-[1.7] text-muted">
               One desktop app. No account, no browser extension, no server to
               set up. The beta is free and the data folder is yours.
             </p>
@@ -93,28 +94,28 @@ export function Download() {
                   className={cn(
                     "group relative flex min-h-[250px] flex-col overflow-hidden rounded-[22px] border p-6 transition-all duration-500 sm:p-7",
                     isWindows
-                      ? "border-[#191814] bg-[#15161a] text-ink shadow-[0_40px_80px_-50px_rgba(25,24,20,0.9)] hover:-translate-y-1"
-                      : "border-paper-line bg-white/40 text-paper-ink hover:-translate-y-1 hover:bg-white/60"
+                      ? "border-line-strong bg-[#262930] text-ink shadow-[0_40px_80px_-50px_rgba(0,0,0,0.9)] hover:-translate-y-1"
+                      : "border-line bg-white/[0.025] text-ink hover:-translate-y-1 hover:bg-white/[0.05]"
                   )}
                 >
                   {isWindows && (
-                    <div className="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-amber/15 blur-[50px]" />
+                    <div className="pointer-events-none absolute -right-16 -top-16 h-40 w-40 rounded-full bg-warning/15 blur-[50px]" />
                   )}
                   <div className="relative flex items-start justify-between">
-                    <Glyph className={cn("h-9 w-9", isWindows ? "text-[#f4f1e9]" : "text-[#191814]")} />
+                    <Glyph className={cn("h-9 w-9", isWindows ? "text-[#edeef0]" : "text-ink")} />
                     <div className="flex flex-col items-end gap-1.5">
                       <span
                         className={cn(
                           "rounded-full border px-2.5 py-1 text-[8px] font-semibold uppercase tracking-[0.12em]",
                           platform.status === "available"
                             ? "border-[#74c493]/30 bg-[#74c493]/10 text-[#74c493]"
-                            : "border-paper-line bg-white/50 text-paper-muted"
+                            : "border-line bg-white/[0.04] text-muted"
                         )}
                       >
                         {platform.status === "available" ? "Available" : "Coming soon"}
                       </span>
                       {isDetected && (
-                        <span className="mono text-[7.5px] uppercase tracking-[0.12em] text-[#a95f18]">
+                        <span className="mono text-[7.5px] uppercase tracking-[0.12em] text-warning">
                           your system
                         </span>
                       )}
@@ -128,7 +129,7 @@ export function Download() {
                     <p
                       className={cn(
                         "mt-2 text-[11.5px]",
-                        isWindows ? "text-[#a7a39a]" : "text-paper-muted"
+                        isWindows ? "text-[#a3a8b1]" : "text-muted"
                       )}
                     >
                       {platform.meta}
@@ -139,7 +140,7 @@ export function Download() {
                         href={platform.href}
                         target="_blank"
                         rel="noreferrer"
-                        className="group/action mt-5 inline-flex items-center gap-2 text-[12.5px] font-semibold text-amber-strong"
+                        className="group/action mt-5 inline-flex items-center gap-2 text-[12.5px] font-semibold text-warning"
                       >
                         <span className="grid h-7 w-7 place-items-center rounded-full border border-white/15 bg-white/[0.06] transition-colors group-hover/action:bg-white/[0.12]">
                           <ArrowDownToLine className="h-3.5 w-3.5" />
@@ -148,8 +149,8 @@ export function Download() {
                         <ArrowUpRight className="h-3 w-3 transition-transform duration-300 group-hover/action:translate-x-0.5 group-hover/action:-translate-y-0.5" />
                       </a>
                     ) : (
-                      <div className="mt-5 inline-flex items-center gap-2 text-[12px] text-paper-muted">
-                        <span className="grid h-7 w-7 place-items-center rounded-full border border-paper-line bg-white/40">
+                      <div className="mt-5 inline-flex items-center gap-2 text-[12px] text-muted">
+                        <span className="grid h-7 w-7 place-items-center rounded-full border border-line bg-white/[0.04]">
                           <MonitorDown className="h-3.5 w-3.5" />
                         </span>
                         {platform.action}
@@ -163,22 +164,22 @@ export function Download() {
         </div>
 
         <Reveal delay={0.2}>
-          <div className="mt-6 flex flex-col justify-between gap-4 rounded-2xl border border-paper-line bg-white/35 px-5 py-4 sm:flex-row sm:items-center">
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[10.5px] text-paper-muted">
+          <div className="mt-6 flex flex-col justify-between gap-4 rounded-2xl border border-line bg-white/[0.025] px-5 py-4 sm:flex-row sm:items-center">
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[10.5px] text-muted">
               <span className="flex items-center gap-1.5">
-                <ShieldCheck className="h-3.5 w-3.5 text-[#2f7d52]" />
+                <ShieldCheck className="h-3.5 w-3.5 text-[#74c493]" />
                 Builds are published on GitHub Releases
               </span>
-              <span className="hidden h-3 w-px bg-paper-line sm:block" />
+              <span className="hidden h-3 w-px bg-line sm:block" />
               <span>Unsigned beta — SmartScreen may ask once</span>
-              <span className="hidden h-3 w-px bg-paper-line sm:block" />
+              <span className="hidden h-3 w-px bg-line sm:block" />
               <span>Checksums ship with each release</span>
             </div>
             <a
               href={site.releases}
               target="_blank"
               rel="noreferrer"
-              className="group inline-flex shrink-0 items-center gap-1.5 text-[11px] font-semibold text-[#a95f18]"
+              className="group inline-flex shrink-0 items-center gap-1.5 text-[11px] font-semibold text-clay"
             >
               Open releases
               <ArrowUpRight className="h-3 w-3 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -186,7 +187,7 @@ export function Download() {
           </div>
         </Reveal>
 
-        <div className="mt-12 grid gap-4 border-t border-paper-line pt-8 sm:grid-cols-3">
+        <div className="mt-12 grid gap-4 border-t border-line pt-8 sm:grid-cols-3">
           {[
             ["01", "Download", "Grab the Windows beta from Releases."],
             ["02", "Onboard", "Import your resume. Add boards. Pick a pace."],
@@ -194,10 +195,10 @@ export function Download() {
           ].map(([number, title, body], index) => (
             <Reveal key={number} delay={0.08 + index * 0.06}>
               <div className="flex items-start gap-3">
-                <span className="mono text-[10px] text-[#a95f18]">{number}</span>
+                <span className="mono text-[10px] text-warning">{number}</span>
                 <div>
                   <div className="text-[12.5px] font-semibold">{title}</div>
-                  <div className="mt-1 text-[11px] leading-relaxed text-paper-muted">{body}</div>
+                  <div className="mt-1 text-[11px] leading-relaxed text-muted">{body}</div>
                 </div>
               </div>
             </Reveal>
@@ -205,8 +206,8 @@ export function Download() {
         </div>
 
         <Reveal delay={0.1}>
-          <div className="mt-8 flex items-center gap-2 text-[10px] text-paper-muted">
-            <Check className="h-3 w-3 text-[#2f7d52]" />
+          <div className="mt-8 flex items-center gap-2 text-[10px] text-muted">
+            <Check className="h-3 w-3 text-[#74c493]" />
             No email required. No account created. The download is the whole signup.
           </div>
         </Reveal>

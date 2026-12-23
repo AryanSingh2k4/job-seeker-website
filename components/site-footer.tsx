@@ -37,8 +37,8 @@ export function SiteFooter() {
                   Releases
                   <ArrowUpRight className="h-3 w-3" />
                 </a>
-                <span className="inline-flex h-9 items-center gap-2 rounded-full border border-jade/20 bg-jade/[0.05] px-3.5 text-[11px] text-jade">
-                  <span className="h-1 w-1 rounded-full bg-jade" />
+                <span className="inline-flex h-9 items-center gap-2 rounded-full border border-success/20 bg-success/[0.05] px-3.5 text-[11px] text-success">
+                  <span className="h-1 w-1 rounded-full bg-success" />
                   Local-first
                 </span>
               </div>

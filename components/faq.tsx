@@ -18,7 +18,7 @@ export function Faq() {
             <div className="lg:sticky lg:top-32">
               <Reveal>
                 <div className="eyebrow flex items-center gap-2.5">
-                  <span className="h-px w-8 bg-amber/60" />
+                  <span className="h-px w-8 bg-clay/70" />
                   Questions
                 </div>
               </Reveal>
@@ -26,7 +26,7 @@ export function Faq() {
                 <h2 className="display mt-5 text-[clamp(2.8rem,5vw,4.5rem)]">
                   Short answers,
                   <br />
-                  <span className="italic text-amber">no fine print.</span>
+                  <span className="italic text-warm">no fine print.</span>
                 </h2>
               </Reveal>
               <Reveal delay={0.16}>
@@ -43,7 +43,7 @@ export function Faq() {
                   className="group mt-7 inline-flex items-center gap-1.5 text-[12px] font-medium text-ink"
                 >
                   Ask us something else
-                  <ArrowUpRight className="h-3.5 w-3.5 text-amber transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  <ArrowUpRight className="h-3.5 w-3.5 text-clay transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </a>
               </Reveal>
             </div>
@@ -73,7 +73,7 @@ export function Faq() {
                         <span
                           className={`grid h-6 w-6 shrink-0 place-items-center rounded-full border transition-colors ${
                             isOpen
-                              ? "border-amber/40 bg-amber/10 text-amber"
+                              ? "border-warning/40 bg-warning/10 text-warning"
                               : "border-line text-faint group-hover:border-line-strong"
                           }`}
                         >

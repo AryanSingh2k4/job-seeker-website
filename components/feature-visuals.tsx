@@ -13,15 +13,15 @@ import {
 } from "lucide-react";
 
 const inboxJobs = [
-  { company: "Northwind", role: "Senior Frontend Engineer", score: 91, tone: "jade" },
-  { company: "Halcyon", role: "ML Platform Engineer", score: 84, tone: "amber" },
-  { company: "Fieldnote", role: "Staff Software Engineer", score: 88, tone: "jade" },
+  { company: "Northwind", role: "Senior Frontend Engineer", score: 91, tone: "success" },
+  { company: "Halcyon", role: "ML Platform Engineer", score: 84, tone: "accent" },
+  { company: "Fieldnote", role: "Staff Software Engineer", score: 88, tone: "success" },
   { company: "Cinder", role: "Product Designer", score: 67, tone: "faint" },
 ];
 
 export function InboxVisual() {
   return (
-    <div className="relative mt-7 overflow-hidden rounded-xl border border-line bg-[#101114]">
+    <div className="relative mt-7 overflow-hidden rounded-xl border border-line bg-[#181a20]">
       <div className="flex items-center justify-between border-b border-line px-3 py-2">
         <div className="flex items-center gap-1.5">
           <span className="mono text-[8px] uppercase tracking-[0.16em] text-faint">Inbox</span>
@@ -32,7 +32,7 @@ export function InboxVisual() {
             <span
               key={filter}
               className={`rounded-full px-2 py-0.5 text-[8px] ${
-                index === 0 ? "bg-amber/15 text-amber-strong" : "text-faint"
+                index === 0 ? "bg-clay/15 text-clay" : "text-faint"
               }`}
             >
               {filter}
@@ -62,15 +62,15 @@ export function InboxVisual() {
               </div>
             </div>
             <div className="hidden items-center gap-1 sm:flex">
-              <Check className="h-2.5 w-2.5 text-jade/70" />
+              <Check className="h-2.5 w-2.5 text-success/70" />
               <span className="text-[8px] text-faint">tailored</span>
             </div>
             <span
               className={`mono rounded-full border px-1.5 py-0.5 text-[8px] ${
-                job.tone === "jade"
-                  ? "border-jade/25 bg-jade/10 text-jade"
-                  : job.tone === "amber"
-                    ? "border-amber/25 bg-amber/10 text-amber"
+                job.tone === "success"
+                  ? "border-success/25 bg-success/10 text-success"
+                  : job.tone === "accent"
+                    ? "border-warning/25 bg-warning/10 text-warning"
                     : "border-line bg-white/[0.03] text-faint"
               }`}
             >
@@ -79,7 +79,7 @@ export function InboxVisual() {
           </motion.div>
         ))}
       </div>
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-[#101114] to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-[#181a20] to-transparent" />
     </div>
   );
 }
@@ -91,7 +91,7 @@ export function ScoreVisual() {
     <div className="mt-7 flex items-center gap-5">
       <div className="relative grid h-[116px] w-[116px] shrink-0 place-items-center">
         <svg viewBox="0 0 96 96" className="h-full w-full -rotate-90">
-          <circle cx="48" cy="48" r={radius} fill="none" stroke="rgba(244,241,233,0.07)" strokeWidth="5" />
+          <circle cx="48" cy="48" r={radius} fill="none" stroke="rgba(255,255,255,0.07)" strokeWidth="5" />
           <motion.circle
             cx="48"
             cy="48"
@@ -108,7 +108,7 @@ export function ScoreVisual() {
           />
           <defs>
             <linearGradient id="feature-score" x1="0" y1="0" x2="96" y2="96">
-              <stop stopColor="#e3a55f" />
+              <stop stopColor="#e0b45c" />
               <stop offset="1" stopColor="#74c493" />
             </linearGradient>
           </defs>
@@ -132,7 +132,7 @@ export function ScoreVisual() {
             </div>
             <div className="h-0.5 overflow-hidden rounded-full bg-white/8">
               <motion.div
-                className="h-full rounded-full bg-amber/80"
+                className="h-full rounded-full bg-warning/80"
                 initial={{ width: 0 }}
                 whileInView={{ width: `${value}%` }}
                 viewport={{ once: true }}
@@ -148,34 +148,34 @@ export function ScoreVisual() {
 
 export function TruthVisual() {
   return (
-    <div className="relative mt-7 rounded-xl border border-line bg-[#101114] p-3">
+    <div className="relative mt-7 rounded-xl border border-line bg-[#181a20] p-3">
       <div className="flex items-center justify-between border-b border-line pb-2">
         <div className="flex items-center gap-1.5">
-          <FileText className="h-3 w-3 text-amber" />
+          <FileText className="h-3 w-3 text-clay" />
           <span className="text-[9px] text-muted">tailored-resume.pdf</span>
         </div>
-        <span className="flex items-center gap-1 rounded-full border border-jade/20 bg-jade/10 px-1.5 py-0.5 text-[7.5px] text-jade">
+        <span className="flex items-center gap-1 rounded-full border border-success/20 bg-success/10 px-1.5 py-0.5 text-[7.5px] text-success">
           <ShieldCheck className="h-2 w-2" />
           checked
         </span>
       </div>
       <div className="mt-2.5 space-y-2">
-        <div className="flex items-start gap-2 rounded-md border border-jade/15 bg-jade/[0.045] px-2 py-1.5">
-          <Check className="mt-0.5 h-2.5 w-2.5 shrink-0 text-jade" />
+        <div className="flex items-start gap-2 rounded-md border border-success/15 bg-success/[0.045] px-2 py-1.5">
+          <Check className="mt-0.5 h-2.5 w-2.5 shrink-0 text-success" />
           <div>
             <div className="text-[8.5px] leading-relaxed text-muted">
               Built the design system behind four products.
             </div>
-            <div className="mono mt-0.5 text-[7px] text-jade/70">source: profile · experience[0]</div>
+            <div className="mono mt-0.5 text-[7px] text-success/70">source: profile · experience[0]</div>
           </div>
         </div>
-        <div className="flex items-start gap-2 rounded-md border border-amber/15 bg-amber/[0.04] px-2 py-1.5">
-          <Check className="mt-0.5 h-2.5 w-2.5 shrink-0 text-amber" />
+        <div className="flex items-start gap-2 rounded-md border border-warning/15 bg-warning/[0.04] px-2 py-1.5">
+          <Check className="mt-0.5 h-2.5 w-2.5 shrink-0 text-warning" />
           <div>
             <div className="text-[8.5px] leading-relaxed text-muted">
               Led the Next.js migration for 2.1M users.
             </div>
-            <div className="mono mt-0.5 text-[7px] text-amber/70">source: profile · experience[1]</div>
+            <div className="mono mt-0.5 text-[7px] text-warning/70">source: profile · experience[1]</div>
           </div>
         </div>
         <div className="group/reject relative flex items-start gap-2 rounded-md border border-red-400/15 bg-red-400/[0.04] px-2 py-1.5">
@@ -189,7 +189,7 @@ export function TruthVisual() {
         </div>
       </div>
       <div className="mt-2.5 flex items-center gap-1.5 text-[8px] text-faint">
-        <Sparkles className="h-2.5 w-2.5 text-amber" />
+        <Sparkles className="h-2.5 w-2.5 text-clay" />
         3 claims verified · 1 softened · 0 invented
       </div>
     </div>
@@ -198,11 +198,11 @@ export function TruthVisual() {
 
 export function SubmitVisual() {
   return (
-    <div className="relative mt-7 overflow-hidden rounded-xl border border-line bg-[#101114] p-3.5">
+    <div className="relative mt-7 overflow-hidden rounded-xl border border-line bg-[#181a20] p-3.5">
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2">
           <span className="grid h-6 w-6 place-items-center rounded-full border border-line bg-white/[0.04]">
-            <Lock className="h-3 w-3 text-amber" />
+            <Lock className="h-3 w-3 text-warning" />
           </span>
           <div>
             <div className="text-[10px] text-ink">Auto-submit</div>
@@ -215,7 +215,7 @@ export function SubmitVisual() {
             aria-hidden="true"
           >
             <span className="absolute left-0.5 top-0.5 grid h-3.5 w-3.5 place-items-center rounded-full bg-faint/70">
-              <Lock className="h-2 w-2 text-[#101114]" />
+              <Lock className="h-2 w-2 text-[#181a20]" />
             </span>
             <span className="mono absolute inset-y-0 right-1.5 grid place-items-center text-[6px] uppercase tracking-[0.08em] text-faint">
               off
@@ -225,15 +225,15 @@ export function SubmitVisual() {
         </div>
       </div>
 
-      <div className="mt-3 rounded-lg border border-amber/20 bg-amber/[0.055] p-2.5">
+      <div className="mt-3 rounded-lg border border-warning/20 bg-warning/[0.055] p-2.5">
         <div className="flex items-start gap-2">
           <span className="relative mt-0.5 flex h-2 w-2 shrink-0">
-            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber opacity-50" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-amber" />
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-warning opacity-50" />
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-warning" />
           </span>
           <div>
-            <div className="text-[9.5px] font-semibold text-amber-strong">Paused for review</div>
-            <div className="mt-0.5 text-[8px] leading-relaxed text-amber/70">
+            <div className="text-[9.5px] font-semibold text-warning">Paused for review</div>
+            <div className="mt-0.5 text-[8px] leading-relaxed text-warning/70">
               The application is filled. Read it, change it, or close the tab.
             </div>
           </div>
@@ -241,7 +241,7 @@ export function SubmitVisual() {
       </div>
 
       <div className="relative mt-3">
-        <div className="flex h-8 items-center justify-center gap-1.5 rounded-md border border-amber/30 bg-amber/[0.08] text-[9px] font-semibold text-amber-strong">
+        <div className="flex h-8 items-center justify-center gap-1.5 rounded-md border border-warning/30 bg-warning/[0.08] text-[9px] font-semibold text-warning">
           <Lock className="h-2.5 w-2.5" />
           Submit application
         </div>
@@ -266,12 +266,12 @@ export function LocalVisual() {
         <div className="absolute inset-0 rounded-full border border-line" />
         <div className="absolute inset-4 rounded-full border border-line/80" />
         <motion.div
-          className="absolute inset-0 rounded-full border border-dashed border-amber/20"
+          className="absolute inset-0 rounded-full border border-dashed border-success/30"
           animate={{ rotate: 360 }}
           transition={{ duration: 24, repeat: Infinity, ease: "linear" }}
         />
-        <div className="relative grid h-14 w-14 place-items-center rounded-2xl border border-amber/25 bg-amber/10">
-          <Lock className="h-5 w-5 text-amber" />
+        <div className="relative grid h-14 w-14 place-items-center rounded-2xl border border-success/25 bg-success/10">
+          <Lock className="h-5 w-5 text-success" />
         </div>
       </div>
       {[
@@ -282,14 +282,14 @@ export function LocalVisual() {
       ].map((node, index) => (
         <motion.span
           key={node.label}
-          className={`mono absolute rounded-full border border-line bg-[#15161a] px-2 py-1 text-[7.5px] text-faint ${node.className}`}
+          className={`mono absolute rounded-full border border-line bg-[#1a1d23] px-2 py-1 text-[7.5px] text-faint ${node.className}`}
           animate={{ y: [0, -4, 0] }}
           transition={{ duration: 5 + index, repeat: Infinity, ease: "easeInOut", delay: index * 0.4 }}
         >
           {node.label}
         </motion.span>
       ))}
-      <div className="absolute bottom-1 left-1/2 flex -translate-x-1/2 items-center gap-1.5 rounded-full border border-jade/20 bg-jade/[0.06] px-2.5 py-1 text-[8px] text-jade">
+      <div className="absolute bottom-1 left-1/2 flex -translate-x-1/2 items-center gap-1.5 rounded-full border border-success/20 bg-success/[0.06] px-2.5 py-1 text-[8px] text-success">
         <CloudOff className="h-2.5 w-2.5" />
         no sync · no telemetry
       </div>
@@ -299,24 +299,24 @@ export function LocalVisual() {
 
 export function InterruptVisual() {
   return (
-    <div className="relative mt-7 overflow-hidden rounded-xl border border-line bg-[#101114] p-3">
+    <div className="relative mt-7 overflow-hidden rounded-xl border border-line bg-[#181a20] p-3">
       <div className="flex items-center justify-between border-b border-line pb-2">
         <span className="mono text-[8px] uppercase tracking-[0.16em] text-faint">automation browser</span>
-        <span className="flex items-center gap-1 text-[8px] text-amber">
-          <span className="h-1 w-1 rounded-full bg-amber" />
+        <span className="flex items-center gap-1 text-[8px] text-warning">
+          <span className="h-1 w-1 rounded-full bg-warning" />
           paused
         </span>
       </div>
-      <div className="mt-2.5 rounded-lg border border-dashed border-amber/20 bg-white/[0.02] p-3 text-center">
+      <div className="mt-2.5 rounded-lg border border-dashed border-warning/25 bg-white/[0.02] p-3 text-center">
         <div className="mx-auto grid h-9 w-9 place-items-center rounded-lg border border-line bg-white/[0.03]">
-          <ShieldCheck className="h-4 w-4 text-amber" />
+          <ShieldCheck className="h-4 w-4 text-warning" />
         </div>
         <div className="mt-2 text-[9.5px] font-medium text-ink">Human check required</div>
         <div className="mt-0.5 text-[8px] leading-relaxed text-faint">
           A challenge appeared. Solve it in the visible browser, or the run closes cleanly.
         </div>
         <div className="mt-2 flex items-center justify-center gap-2">
-          <span className="rounded-full border border-amber/25 bg-amber/10 px-2 py-1 text-[8px] text-amber-strong">
+          <span className="rounded-full border border-warning/30 bg-warning/10 px-2 py-1 text-[8px] text-warning">
             Continue in browser
           </span>
           <span className="rounded-full border border-line px-2 py-1 text-[8px] text-faint">Abort run</span>

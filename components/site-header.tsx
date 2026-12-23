@@ -39,8 +39,8 @@ export function SiteHeader() {
           className={cn(
             "relative mx-auto flex h-[58px] max-w-[1160px] items-center justify-between gap-3 rounded-full border px-2.5 transition-[background-color,border-color,box-shadow] duration-500",
             scrolled && !open
-              ? "border-line-strong bg-[#171a21]/90 shadow-[0_26px_70px_-30px_rgba(0,0,0,1)] backdrop-blur-2xl"
-              : "border-line bg-[#171a21]/60 shadow-[0_18px_50px_-34px_rgba(0,0,0,0.9)] backdrop-blur-xl"
+              ? "border-line-strong bg-[#1e2127]/90 shadow-[0_26px_70px_-30px_rgba(0,0,0,1)] backdrop-blur-2xl"
+              : "border-line bg-[#1e2127]/60 shadow-[0_18px_50px_-34px_rgba(0,0,0,0.9)] backdrop-blur-xl"
           )}
         >
           {/* glass sheen */}
@@ -83,7 +83,7 @@ export function SiteHeader() {
             <Magnetic strength={0.16}>
               <a
                 href="#download"
-                className="group inline-flex h-9 items-center gap-1.5 rounded-full bg-ink px-3.5 text-[12.5px] font-semibold text-bg transition-colors hover:bg-amber-strong"
+                className="group inline-flex h-9 items-center gap-1.5 rounded-full bg-ink px-3.5 text-[12.5px] font-semibold text-bg transition-colors hover:bg-white/90"
               >
                 Download
                 <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -136,7 +136,7 @@ export function SiteHeader() {
               <a
                 href="#download"
                 onClick={() => setOpen(false)}
-                className="flex h-14 items-center justify-center gap-2 rounded-full bg-amber text-[15px] font-semibold text-bg"
+                className="flex h-14 items-center justify-center gap-2 rounded-full bg-ink text-[15px] font-semibold text-bg"
               >
                 Download JobSeeker
                 <ArrowUpRight className="h-4 w-4" />

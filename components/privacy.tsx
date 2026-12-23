@@ -18,14 +18,14 @@ export function Privacy() {
   return (
     <section id="privacy" className="relative overflow-hidden py-24 sm:py-32">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-line-strong to-transparent" />
-      <div className="pointer-events-none absolute right-0 top-1/4 h-[28rem] w-[28rem] translate-x-1/3 rounded-full bg-amber/[0.05] blur-[110px]" />
+      <div className="pointer-events-none absolute right-0 top-1/4 h-[28rem] w-[28rem] translate-x-1/3 rounded-full bg-[#74c493]/10 blur-[110px]" />
 
       <div className="mx-auto max-w-[1320px] px-5 sm:px-8">
         <div className="grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-20">
           <div>
             <Reveal>
               <div className="eyebrow flex items-center gap-2.5">
-                <span className="h-px w-8 bg-amber/60" />
+                <span className="h-px w-8 bg-clay/70" />
                 Privacy, by construction
               </div>
             </Reveal>
@@ -33,7 +33,7 @@ export function Privacy() {
               <h2 className="display mt-5 text-[clamp(2.8rem,5.4vw,4.9rem)]">
                 Your career is
                 <br />
-                not <span className="italic text-amber">training data.</span>
+                not <span className="italic text-warm">training data.</span>
               </h2>
             </Reveal>
             <Reveal delay={0.16}>
@@ -67,7 +67,7 @@ export function Privacy() {
                   onClick={() => setBlocked(true)}
                   className="group inline-flex items-center gap-2 rounded-full border border-line px-4 py-2 text-[11px] text-muted transition-colors hover:border-line-strong hover:text-ink"
                 >
-                  <CloudOff className="h-3.5 w-3.5 text-amber" />
+                  <CloudOff className="h-3.5 w-3.5 text-warning" />
                   Try to sync my data
                   <span className="text-faint transition-transform duration-300 group-hover:translate-x-0.5">→</span>
                 </button>
@@ -76,7 +76,7 @@ export function Privacy() {
                   animate={blocked ? { opacity: 1, y: 0, height: "auto" } : { opacity: 0, y: -4, height: 0 }}
                   className="overflow-hidden"
                 >
-                  <div className="mt-2 inline-flex items-center gap-2 rounded-lg border border-jade/20 bg-jade/[0.06] px-3 py-2 text-[10px] text-jade">
+                  <div className="mt-2 inline-flex items-center gap-2 rounded-lg border border-success/20 bg-success/[0.06] px-3 py-2 text-[10px] text-success">
                     <Check />
                     No destination configured. That's the point.
                   </div>
@@ -88,14 +88,14 @@ export function Privacy() {
           {/* local vault */}
           <Reveal delay={0.15}>
             <div className="relative">
-              <div className="pointer-events-none absolute -inset-6 -z-10 rounded-[36px] bg-amber/[0.06] blur-2xl" />
-              <div className="relative overflow-hidden rounded-[28px] border border-line bg-[#2a3140] p-6 sm:p-8">
+              <div className="pointer-events-none absolute -inset-6 -z-10 rounded-[36px] bg-[#cbb79a]/10 blur-2xl" />
+              <div className="relative overflow-hidden rounded-[28px] border border-line bg-[#1e2127] p-6 sm:p-8">
                 <div className="pointer-events-none absolute inset-0 grid-bg-fine opacity-30" />
                 <div className="relative">
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-2.5">
-                      <div className="grid h-8 w-8 place-items-center rounded-lg border border-amber/25 bg-amber/10">
-                        <Lock className="h-4 w-4 text-amber" />
+                      <div className="grid h-8 w-8 place-items-center rounded-lg border border-success/25 bg-success/10">
+                        <Lock className="h-4 w-4 text-success" />
                       </div>
                       <div>
                         <div className="text-[12px] font-semibold">This device</div>
@@ -104,8 +104,8 @@ export function Privacy() {
                         </div>
                       </div>
                     </div>
-                    <span className="flex items-center gap-1.5 rounded-full border border-jade/20 bg-jade/[0.07] px-2.5 py-1 text-[8.5px] text-jade">
-                      <span className="h-1 w-1 rounded-full bg-jade" />
+                    <span className="flex items-center gap-1.5 rounded-full border border-success/20 bg-success/[0.07] px-2.5 py-1 text-[8.5px] text-success">
+                      <span className="h-1 w-1 rounded-full bg-success" />
                       local only
                     </span>
                   </div>
@@ -140,15 +140,15 @@ export function Privacy() {
                   </div>
 
                   <div className="mt-6 flex items-center gap-2 border-t border-line pt-4 text-[9px] text-faint">
-                    <ShieldCheck className="h-3 w-3 text-jade" />
+                    <ShieldCheck className="h-3 w-3 text-success" />
                     The only outbound calls are the boards you crawl and the model you choose.
                   </div>
                 </div>
               </div>
 
-              <div className="absolute -bottom-3 -right-3 hidden rounded-xl border border-line bg-[#1a1c21] px-3 py-2 shadow-xl sm:block">
+              <div className="absolute -bottom-3 -right-3 hidden rounded-xl border border-line bg-[#1e2127] px-3 py-2 shadow-xl sm:block">
                 <div className="flex items-center gap-1.5">
-                  <Trash2 className="h-3 w-3 text-amber" />
+                  <Trash2 className="h-3 w-3 text-danger" />
                   <span className="text-[9.5px] text-muted">Delete the folder. It's gone.</span>
                 </div>
               </div>
