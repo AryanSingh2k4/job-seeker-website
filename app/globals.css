@@ -128,10 +128,15 @@ body {
 }
 
 .text-warm {
+  display: inline-block;
+  padding: 0.08em 0.14em;
+  margin: -0.08em -0.14em;
   background: linear-gradient(100deg, #cbb79a 0%, #e0b45c 52%, #e0866f 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 /* ---------- materials ---------- */
